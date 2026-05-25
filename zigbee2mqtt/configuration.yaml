@@ -1,0 +1,24 @@
+homeassistant: false
+permit_join: false   # Включаем только при добавлении новых устройств
+
+mqtt:
+  base_topic: zigbee2mqtt
+  server: 'mqtt://mosquitto:1883'
+  user: zigbee2mqtt          # см. .env → MQTT_Z2M_USERNAME
+  password: changeme_z2m_password   # см. .env → MQTT_Z2M_PASSWORD
+
+serial:
+  port: /dev/ttyUSB0         # переопределяется через ZIGBEE_SERIAL_PORT в .env
+
+frontend:
+  port: 8080
+  host: 0.0.0.0
+
+advanced:
+  log_level: info
+  network_key: GENERATE      # Zigbee2MQTT сгенерирует ключ при первом запуске
+  pan_id: GENERATE
+  channel: 11                # каналы 11, 15, 20, 25 наименее перекрываются с Wi-Fi 2.4 GHz
+
+devices:
+
