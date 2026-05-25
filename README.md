@@ -703,7 +703,7 @@ FIRST_ADMIN_PASSWORD=admin_пароль
 
 WireGuard конфигурация:
 
-**Сервер (Yandex Cloud VM)** `/etc/wireguard/wg0.conf`:
+**Сервер (VM в облаке)** `/etc/wireguard/wg0.conf`:
 ```ini
 [Interface]
 Address    = 10.10.0.1/16
@@ -726,7 +726,7 @@ PrivateKey          = <приватный_ключ_OPi>
 MTU                 = 1450
 
 [Peer]
-# Yandex Cloud VM
+# Cloud VM
 PublicKey           = <публичный_ключ_VM>
 PresharedKey        = <общий_ключ>
 AllowedIPs          = 10.10.0.1/32
