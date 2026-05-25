@@ -1,5 +1,3 @@
-# Документация — Smart Home IoT Platform
-
 **URL сервиса:** https://smarthome.metaheaven.ru
 
 ---
